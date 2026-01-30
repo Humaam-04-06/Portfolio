@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KairoOS - Interactive Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Interactive browser-based operating system portfolio with Windows XP, 7, 10, and 11 themes. Explore apps, games, and themed portfolios.">
+    <meta name="keywords" content="portfolio, interactive, OS, Windows, web development, JavaScript, HTML, CSS">
+    <meta name="author" content="Syed Humaam Ahmed">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KairoOS - Interactive Portfolio">
+    <meta property="og:description"
+        content="Experience a fully interactive OS portfolio with 4 unique themes, 13 apps, and mini-games!">
+    <meta property="og:url" content="https://github.com/Humaam-04-06">
+
+    <!-- Dynamic Favicon (changes with theme) -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon-xp.svg" id="favicon">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- jQuery UI CSS -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/components/window.css">
+    <link rel="stylesheet" href="css/components/taskbar.css">
+    <link rel="stylesheet" href="css/components/desktop.css">
+    <link rel="stylesheet" href="css/components/apps.css">
+    <link rel="stylesheet" href="css/components/onboarding.css">
+    <link rel="stylesheet" href="css/components/debug.css">
+
+    <!-- Theme CSS (loaded dynamically by ThemeEngine) -->
+    <link rel="stylesheet" href="css/themes/xp.css" id="theme-stylesheet">
+</head>
+
+<body>
+
+    <div id="boot-screen">
+        <div class="boot-container">
+            <div class="boot-logo">
+                <h1 id="boot-os-name">Windows XP</h1>
+                <p class="boot-version">Version <span id="boot-version-text">1.0</span></p>
+            </div>
+            <div class="boot-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <p class="boot-status">Starting Windows XP...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Desktop Environment -->
+    <div id="desktop" style="display: none;">
+
+        <!-- Desktop Icons Container -->
+        <div id="desktop-icons">
+            <!-- Icons will be rendered here by Desktop.js -->
+        </div>
+
+        <!-- Windows Container -->
+        <div id="windows-container">
+            <!-- Windows will be created here by WindowManager.js -->
+        </div>
+
+        <!-- Taskbar -->
+        <div id="taskbar">
+            <div class="taskbar-start">
+                <button id="start-button" class="btn-start">
+                    <span class="start-icon">⊞</span>
+                    <span class="start-text">Start</span>
+                </button>
+            </div>
+
+            <div class="taskbar-apps" id="taskbar-apps">
+                <!-- Running apps will appear here -->
+            </div>
+
+            <div class="taskbar-tray">
+                <div class="system-tray">
+                    <span class="tray-icon" id="os-version-indicator" title="OS Version">🖥️</span>
+                    <span class="tray-icon" id="achievement-indicator" title="Achievements">🏆</span>
+                </div>
+                <div class="taskbar-clock" id="taskbar-clock">
+                    12:00 PM
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Menu -->
+        <div id="start-menu" style="display: none;">
+            <div class="start-menu-header">
+                <div class="user-info">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-name">User</div>
+                </div>
+            </div>
+            <div class="start-menu-apps" id="start-menu-apps">
+                <!-- Apps will be listed here -->
+            </div>
+            <div class="start-menu-footer">
+                <button class="btn-power" id="btn-shutdown" title="Shutdown">⏻</button>
+            </div>
+        </div>
+
+        <!-- Context Menu -->
+        <div id="context-menu" class="context-menu" style="display: none;">
+            <ul>
+                <li data-action="refresh">Refresh</li>
+                <li data-action="personalize">Personalize</li>
+                <li class="separator"></li>
+                <li data-action="debug">Debug Mode</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Onboarding Modal (First-time users) -->
+    <div id="onboarding-modal" class="modal" style="display: none;">
+        <!-- Onboarding content will be added by OnboardingManager.js -->
+    </div>
+
+    <!-- Achievement Toast -->
+    <div id="achievement-toast" class="achievement-toast" style="display: none;">
+        <div class="achievement-icon">🏆</div>
+        <div class="achievement-content">
+            <div class="achievement-title">Achievement Unlocked!</div>
+            <div class="achievement-description"></div>
+        </div>
+    </div>
+
+    <!-- Debug Panel -->
+    <div id="debug-panel" class="debug-panel" style="display: none;">
+        <!-- Debug content will be added by DebugManager.js -->
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- jQuery UI -->
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core System -->
+    <script src="js/data/ProjectsData.js"></script>
+    <script src="js/core/EventBus.js"></script>
+    <script src="js/core/StateManager.js"></script>
+    <script src="js/core/FileSystem.js"></script>
+    <script src="js/core/ThemeEngine.js"></script>
+    <script src="js/core/OSCore.js"></script>
+
+    <!-- Components -->
+    <script src="js/components/WindowManager.js"></script>
+    <script src="js/components/Desktop.js"></script>
+    <script src="js/components/Taskbar.js"></script>
+
+    <!-- Systems -->
+    <script src="js/systems/SoundManager.js"></script>
+    <script src="js/systems/OnboardingManager.js"></script>
+    <script src="js/systems/AchievementManager.js"></script>
+    <script src="js/systems/DebugManager.js"></script>
+
+    <!-- Apps -->
+    <script src="js/apps/AppRegistry.js"></script>
+    <script src="js/apps/Notepad.js"></script>
+    <script src="js/apps/Calculator.js"></script>
+    <script src="js/apps/Paint.js"></script>
+    <script src="js/apps/FileExplorer.js"></script>
+    <script src="js/apps/ResumeViewer.js"></script>
+    <script src="js/apps/Browser.js"></script>
+    <script src="js/apps/Terminal.js"></script>
+    <script src="js/apps/Settings.js"></script>
+    <script src="js/apps/Minesweeper.js"></script>
+    <script src="js/apps/MusicPlayer.js"></script>
+    <script src="js/apps/Contact.js"></script>
+    <script src="js/apps/ChatBot.js"></script>
+
+    <!-- Games -->
+    <script src="js/games/TicTacToe.js"></script>
+    <script src="js/games/Snake.js"></script>
+    <script src="js/games/MemoryGame.js"></script>
+
+    <!-- Initialize OS -->
+    <script>
+        // Start KairoOS when DOM is ready
+        $(document).ready(function () {
+            OSCore.boot();
+        });
+    </script>
+
+</body>
+
+</html>

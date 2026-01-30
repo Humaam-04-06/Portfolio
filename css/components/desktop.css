@@ -1,0 +1,160 @@
+/**
+ * desktop.css - Desktop Environment Styling
+ */
+
+/* ===== DESKTOP ICONS ===== */
+#desktop-icons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 40px);
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 100px);
+    grid-auto-rows: 100px;
+    gap: 20px;
+    align-content: start;
+}
+
+.desktop-icon {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+    user-select: none;
+}
+
+.desktop-icon:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.desktop-icon.selected {
+    background: rgba(255, 255, 255, 0.2);
+    outline: 1px dotted rgba(255, 255, 255, 0.5);
+}
+
+.desktop-icon-image {
+    font-size: 48px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.desktop-icon-label {
+    font-size: 12px;
+    color: white;
+    text-align: center;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    word-wrap: break-word;
+    max-width: 100%;
+}
+
+/* ===== CONTEXT MENU ===== */
+.context-menu {
+    position: fixed;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    padding: 4px 0;
+    min-width: 180px;
+    z-index: 9999;
+}
+
+.context-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.context-menu li {
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.context-menu li:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.context-menu li.separator {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.1);
+    margin: 4px 0;
+    padding: 0;
+    cursor: default;
+}
+
+.context-menu li.separator:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+/* ===== THEME VARIATIONS ===== */
+
+/* XP Theme */
+.theme-xp .desktop-icon:hover {
+    background: rgba(51, 153, 255, 0.3);
+}
+
+.theme-xp .desktop-icon.selected {
+    background: rgba(51, 153, 255, 0.5);
+}
+
+/* Win7 Theme */
+.theme-win7 .desktop-icon {
+    backdrop-filter: blur(5px);
+}
+
+/* Win10 Theme */
+.theme-win10 .desktop-icon {
+    border-radius: 0;
+}
+
+.theme-win10 .desktop-icon:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Win11 Theme */
+.theme-win11 .desktop-icon {
+    border-radius: 8px;
+}
+
+.theme-win11 .desktop-icon:hover {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+}
+
+.theme-win11 .context-menu {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(20px);
+    border-radius: 8px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    #desktop-icons {
+        grid-template-columns: repeat(auto-fill, 80px);
+        grid-auto-rows: 80px;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .desktop-icon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .desktop-icon-image {
+        font-size: 36px;
+    }
+
+    .desktop-icon-label {
+        font-size: 11px;
+    }
+}

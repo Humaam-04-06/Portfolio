@@ -1,0 +1,67 @@
+{
+    "portfolios": {
+        "xp": {
+            "id": "xp",
+            "name": "KairoOS XP Portfolio",
+            "version": "1.0",
+            "url": "portfolios/xp/index.html",
+            "description": "Classic Windows XP themed portfolio with skeuomorphic design, gradients, and nostalgic UI elements",
+            "theme": "Classic & Nostalgic",
+            "features": [
+                "Windows XP style window design",
+                "Classic blue gradients",
+                "Skeuomorphic buttons and panels",
+                "Retro status bar"
+            ]
+        },
+        "win7": {
+            "id": "win7",
+            "name": "KairoOS 7 Portfolio",
+            "version": "2.0",
+            "url": "portfolios/win7/index.html",
+            "description": "Windows 7 inspired portfolio with Aero glass effects, transparency, and elegant design",
+            "theme": "Glass & Elegant",
+            "features": [
+                "Aero glass effects",
+                "Backdrop blur and transparency",
+                "Smooth animations",
+                "Sidebar navigation"
+            ]
+        },
+        "win10": {
+            "id": "win10",
+            "name": "KairoOS 10 Portfolio",
+            "version": "3.0",
+            "url": "portfolios/win10/index.html",
+            "description": "Modern flat design portfolio with clean typography, minimal animations, and professional layout",
+            "theme": "Flat & Modern",
+            "features": [
+                "Flat modern design",
+                "Clean typography",
+                "Minimal animations",
+                "Grid-based layout"
+            ]
+        },
+        "win11": {
+            "id": "win11",
+            "name": "KairoOS 11 Portfolio",
+            "version": "4.0",
+            "url": "portfolios/win11/index.html",
+            "description": "Latest design with rounded corners, soft shadows, mica-style blur, and fluid animations",
+            "theme": "Rounded & Fluid",
+            "features": [
+                "Rounded corners everywhere",
+                "Soft shadows and depth",
+                "Mica-style blur effects",
+                "Fluid animations"
+            ]
+        }
+    },
+    "metadata": {
+        "author": "Syed Humaam Ahmed",
+        "email": "humaamahmed40@gmail.com",
+        "github": "https://github.com/Humaam-04-06",
+        "created": "2026-01-15",
+        "description": "Portfolio configuration for KairoOS - Interactive OS Portfolio"
+    }
+}

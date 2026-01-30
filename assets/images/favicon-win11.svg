@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Windows 11 rounded style favicon -->
+  <defs>
+    <linearGradient id="win11Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0067C0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0078D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00BCF2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded background -->
+  <rect width="64" height="64" rx="16" fill="url(#win11Grad)"/>
+  
+  <!-- Windows 11 centered logo (4 rounded squares) -->
+  <rect x="16" y="16" width="16" height="16" rx="3" fill="#fff"/>
+  <rect x="34" y="16" width="14" height="16" rx="3" fill="#fff"/>
+  <rect x="16" y="34" width="16" height="14" rx="3" fill="#fff"/>
+  <rect x="34" y="34" width="14" height="14" rx="3" fill="#fff"/>
+  
+  <!-- Subtle shadow effect -->
+  <rect x="16" y="16" width="16" height="16" rx="3" fill="#000" opacity="0.1"/>
+  <rect x="34" y="16" width="14" height="16" rx="3" fill="#000" opacity="0.1"/>
+  <rect x="16" y="34" width="16" height="14" rx="3" fill="#000" opacity="0.1"/>
+  <rect x="34" y="34" width="14" height="14" rx="3" fill="#000" opacity="0.1"/>
+</svg>

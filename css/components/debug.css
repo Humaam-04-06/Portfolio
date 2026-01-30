@@ -1,0 +1,299 @@
+/**
+ * debug.css - Debug Panel Styling
+ */
+
+/* Debug Panel */
+.debug-panel {
+    position: fixed;
+    top: 50px;
+    right: 20px;
+    width: 600px;
+    max-width: 90vw;
+    max-height: 80vh;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    z-index: 9000;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Debug Header */
+.debug-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.debug-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.debug-close {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    font-size: 24px;
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.debug-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Debug Tabs */
+.debug-tabs {
+    display: flex;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    overflow-x: auto;
+}
+
+.debug-tab {
+    padding: 12px 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.debug-tab:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #333;
+}
+
+.debug-tab.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+    background: white;
+}
+
+/* Debug Content */
+.debug-content {
+    flex: 1;
+    overflow-y: auto;
+    background: white;
+}
+
+.debug-tab-content {
+    display: none;
+    padding: 20px;
+}
+
+.debug-tab-content.active {
+    display: block;
+}
+
+/* Debug Section */
+.debug-section {
+    margin-bottom: 24px;
+}
+
+.debug-section h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+    color: #333;
+    border-bottom: 2px solid #667eea;
+    padding-bottom: 8px;
+}
+
+/* Debug Table */
+.debug-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.debug-table thead {
+    background: #f5f5f5;
+}
+
+.debug-table th {
+    text-align: left;
+    padding: 10px;
+    font-weight: 600;
+    color: #666;
+    border-bottom: 2px solid #ddd;
+}
+
+.debug-table td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.debug-table tr:hover {
+    background: #f9f9f9;
+}
+
+.debug-table code {
+    background: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+    color: #e91e63;
+}
+
+.debug-table pre {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* Debug Controls */
+.debug-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    align-items: center;
+}
+
+.debug-controls button {
+    padding: 8px 16px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.debug-controls button:hover {
+    background: #5568d3;
+}
+
+.debug-controls label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #666;
+    cursor: pointer;
+}
+
+.debug-controls input[type="checkbox"] {
+    cursor: pointer;
+}
+
+/* Debug Log */
+.debug-log {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 12px;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 12px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.debug-log-entry {
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.debug-log-entry:last-child {
+    border-bottom: none;
+}
+
+.debug-log-time {
+    color: #858585;
+    margin-right: 8px;
+}
+
+.debug-log-event {
+    color: #4ec9b0;
+    margin-right: 8px;
+    font-weight: 500;
+}
+
+.debug-log-data {
+    color: #ce9178;
+}
+
+.debug-log-entry.command {
+    color: #dcdcaa;
+}
+
+.debug-log-entry.command .prompt {
+    color: #4ec9b0;
+    margin-right: 8px;
+}
+
+.debug-log-entry.result {
+    color: #b5cea8;
+    padding-left: 20px;
+}
+
+.debug-log-entry.error {
+    color: #f48771;
+    padding-left: 20px;
+}
+
+/* Debug Console Input */
+.debug-console-input {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.debug-console-input input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 13px;
+}
+
+.debug-console-input button {
+    padding: 8px 16px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.debug-console-input button:hover {
+    background: #5568d3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .debug-panel {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+    }
+
+    .debug-tabs {
+        overflow-x: scroll;
+    }
+
+    .debug-tab {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}

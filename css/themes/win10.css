@@ -1,0 +1,78 @@
+/**
+ * win10.css - KairoOS 10 Theme (Windows 10 Inspired)
+ * Version 3.0 - Flat design and minimalism
+ */
+
+:root {
+    --primary-color: #0078D4;
+    --window-bg: #FFFFFF;
+    --taskbar-color: #1F1F1F;
+}
+
+/* ===== DESKTOP ===== */
+.theme-win10 #desktop {
+    background: url('../../assets/images/win10-wallpaper.png') center/cover no-repeat;
+    background-color: #0078D4;
+}
+
+/* ===== WINDOWS ===== */
+.theme-win10 .window {
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 0;
+}
+
+/* ===== TASKBAR ===== */
+.theme-win10 #taskbar {
+    background: rgba(31, 31, 31, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+/* ===== START BUTTON ===== */
+.theme-win10 #start-button {
+    background: transparent;
+    border: none;
+    padding: 8px 16px;
+    color: white;
+}
+
+.theme-win10 #start-button .start-icon {
+    font-size: 20px;
+}
+
+.theme-win10 #start-button .start-text {
+    display: none;
+}
+
+.theme-win10 #start-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.theme-win10 #start-button:active {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== START MENU ===== */
+.theme-win10 #start-menu {
+    background: rgba(31, 31, 31, 0.98);
+    backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 0;
+}
+
+.theme-win10 .start-menu-header {
+    background: rgba(0, 120, 212, 0.2);
+}
+
+/* ===== BUTTONS ===== */
+.theme-win10 button {
+    background: rgba(0, 120, 212, 1);
+    color: white;
+    border: none;
+    border-radius: 2px;
+}
+
+.theme-win10 button:hover {
+    background: rgba(0, 103, 192, 1);
+}

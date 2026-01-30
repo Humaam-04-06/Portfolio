@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Windows XP style favicon -->
+  <defs>
+    <linearGradient id="xpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E5C8A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="64" height="64" rx="8" fill="url(#xpGrad)"/>
+  
+  <!-- Window icon -->
+  <rect x="12" y="12" width="40" height="40" rx="2" fill="#fff" opacity="0.9"/>
+  <rect x="12" y="12" width="40" height="8" rx="2" fill="#0066CC"/>
+  
+  <!-- Window sections -->
+  <line x1="32" y1="24" x2="32" y2="52" stroke="#0066CC" stroke-width="2"/>
+  <line x1="12" y1="38" x2="52" y2="38" stroke="#0066CC" stroke-width="2"/>
+  
+  <!-- XP logo style -->
+  <circle cx="22" cy="31" r="4" fill="#4A90E2"/>
+  <circle cx="42" cy="31" r="4" fill="#4A90E2"/>
+  <circle cx="22" cy="45" r="4" fill="#4A90E2"/>
+  <circle cx="42" cy="45" r="4" fill="#4A90E2"/>
+</svg>
